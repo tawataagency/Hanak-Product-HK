@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5EFE9"/>
+  <ellipse cx="300" cy="508" rx="158" ry="18" fill="#DED1C5" opacity="0.55"/>
+  <!-- Oversize Sweatshirt Body -->
+  <path d="M214 134c24 14 54 20 86 20s62-6 86-20l104 68-22 238-58-12 6-168-28 24v194H212V284l-28-24 6 168-58 12-22-238 104-68z" fill="#8C6A58" stroke="#6B4E3F" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ribbed Cuffs & Hem -->
+  <rect x="210" y="458" width="180" height="28" rx="6" fill="#785847" stroke="#5E4335" stroke-width="2"/>
+  <path d="M132 428l58-12 4 24-58 12-4-24z" fill="#785847" stroke="#5E4335" stroke-width="2"/>
+  <path d="M468 428l-58-12-4 24 58 12 4-24z" fill="#785847" stroke="#5E4335" stroke-width="2"/>
+  <!-- Ribbed Collar -->
+  <path d="M230 132c20 42 120 42 140 0l-12-8c-16 30-100 30-116 0l-12 8z" fill="#785847" stroke="#5E4335" stroke-width="2"/>
+  <path d="M244 134c18 26 94 26 112 0" fill="#F2EAE3"/>
+  <!-- V-stitch Sweatshirt Detail -->
+  <path d="M286 170h28l-14 22-14-22z" stroke="#A6826F" stroke-width="2" fill="none"/>
+  <!-- Soft fabric shadow -->
+  <path d="M214 284v174h34V226l-34 58z" fill="#755544" opacity="0.3"/>
+  <path d="M386 284v174h-34V226l34 58z" fill="#A6836F" opacity="0.22"/>
+</svg>

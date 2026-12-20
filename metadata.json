@@ -1,0 +1,8 @@
+{
+  "name": "هانَک",
+  "description": "پیش‌نمایش فروشگاه اینترنتی هانَک — روش آنلاین انواع پوشاک",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

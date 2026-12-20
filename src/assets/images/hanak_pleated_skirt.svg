@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5EFE9"/>
+  <ellipse cx="300" cy="512" rx="165" ry="18" fill="#DED1C5" opacity="0.55"/>
+  <!-- Skirt Main Pleated Body -->
+  <path d="M196 142h208l62 348c-108 22-224 22-332 0l62-348z" fill="#A98A76" stroke="#7E6250" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Alternating Pleats -->
+  <path d="M222 142l-46 355 24 4 42-359h-20z" fill="#957662" opacity="0.55"/>
+  <path d="M262 142l-24 363 26 2 18-365h-20z" fill="#BA9B87" opacity="0.5"/>
+  <path d="M300 142l-6 368h18l-4-368h-8z" fill="#8F715D" opacity="0.45"/>
+  <path d="M338 142l20 365 24-2-24-363h-20z" fill="#BA9B87" opacity="0.5"/>
+  <path d="M378 142l42 359 24-4-46-355h-20z" fill="#957662" opacity="0.55"/>
+  <!-- Waistband -->
+  <rect x="192" y="122" width="216" height="28" rx="6" fill="#7D5F4D" stroke="#62493A" stroke-width="2"/>
+  <path d="M204 136h192" stroke="#9E7F6B" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Soft hem curves -->
+  <path d="M134 490c108 22 224 22 332 0" stroke="#7E6250" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5EFE9"/>
+  <ellipse cx="300" cy="500" rx="150" ry="18" fill="#DED1C5" opacity="0.5"/>
+  <!-- Relaxed Basic Tee Body -->
+  <path d="M214 146c22 14 54 20 86 20s64-6 86-20l102 72-46 78-44-24v214c-64 12-132 12-196 0V272l-44 24-46-78 102-72z" fill="#EFE7DE" stroke="#B7A393" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Subtle shadow drape -->
+  <path d="M202 272v214c22 4 44 6 66 7V210c-22 18-44 40-66 62z" fill="#E3D7CB" opacity="0.45"/>
+  <!-- Sleeve stitch lines -->
+  <path d="M164 258l42 22M436 258l-42 22" stroke="#CBB7A6" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Ribbed Crewneck -->
+  <path d="M236 144c18 38 110 38 128 0" fill="#FAF6F2" stroke="#B7A393" stroke-width="3"/>
+  <path d="M244 152c16 28 96 28 112 0" stroke="#D1C0B2" stroke-width="2"/>
+  <!-- Tiny woven hem label -->
+  <rect x="218" y="458" width="24" height="12" rx="3" fill="#8C6A58" opacity="0.85"/>
+  <!-- Minimalist hem stitch -->
+  <path d="M204 474c64 11 128 11 192 0" stroke="#CBB7A6" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5EFE9"/>
+  <ellipse cx="300" cy="496" rx="160" ry="18" fill="#DED1C5" opacity="0.5"/>
+  <!-- Draped Linen Scarf Layers -->
+  <path d="M180 120c60-20 180-16 240 8 18 8 28 24 22 46l-76 286c-8 26-34 38-60 30l-92-26c-22-6-36-26-32-50l28-190-54-56c-14-14-4-38 24-48z" fill="#C9B29E" stroke="#9A806B" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Top folded drape -->
+  <path d="M196 138c52 24 148 34 222 14-14 48-34 114-52 178-54 12-116 6-158-16l18-112-30-64z" fill="#DECBB9" stroke="#9A806B" stroke-width="2"/>
+  <!-- Diagonal linen texture lines -->
+  <path d="M236 184l-24 120M284 188l-22 132M336 186l-26 138M384 176l-28 140" stroke="#B79E89" stroke-width="1.5" opacity="0.45"/>
+  <!-- Soft fringes at bottom -->
+  <path d="M204 468l-8 28M224 474l-6 28M244 480l-5 28M264 485l-4 28M284 488l-3 28M304 491l-2 27M324 491l1 26M344 488l3 25" stroke="#9A806B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

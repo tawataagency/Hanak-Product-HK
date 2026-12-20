@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5EFE9"/>
+  <ellipse cx="300" cy="526" rx="145" ry="18" fill="#DED1C5" opacity="0.55"/>
+  <!-- Wooden Hanger -->
+  <path d="M300 72c-10 0-17 7-17 16 0 7 4 12 10 15 4 2 7 5 7 11v8" stroke="#9C7A63" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 122l-88 46c-6 3-10 9-10 15v2h196v-2c0-6-4-12-10-15l-88-46z" fill="#B5917A" stroke="#8F6E59" stroke-width="2.5"/>
+  <!-- Midi Dress Silhouette -->
+  <path d="M236 164c18-16 40-22 64-22s46 6 64 22l28 54-36 22-14-30-6 78 52 214c-48 16-128 16-176 0l52-214-6-78-14 30-36-22 28-54z" fill="#D9C5B4" stroke="#9E826D" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soft fabric pleats & shading -->
+  <path d="M262 288l-22 218" stroke="#BFA590" stroke-width="2.5" opacity="0.7"/>
+  <path d="M300 288v224" stroke="#BFA590" stroke-width="2.5" opacity="0.7"/>
+  <path d="M338 288l22 218" stroke="#BFA590" stroke-width="2.5" opacity="0.7"/>
+  <path d="M242 288l-50 208c20 7 38 11 54 13l18-221h-22z" fill="#C9B19D" opacity="0.35"/>
+  <!-- Collar V-neck -->
+  <path d="M268 152c14 28 50 28 64 0" fill="#EAE1D8" stroke="#9E826D" stroke-width="2"/>
+  <!-- Waist Tie Belt -->
+  <rect x="256" y="278" width="88" height="16" rx="8" fill="#8C6A58"/>
+  <path d="M294 294c-10 22-24 44-34 64M306 294c10 20 22 42 30 62" stroke="#8C6A58" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="300" cy="286" r="8" fill="#735545"/>
+</svg>
